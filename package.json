@@ -1,0 +1,13 @@
+{
+  "name": "talon-smoke-target",
+  "version": "0.0.1",
+  "description": "Test repo for Talon executor smoke tests",
+  "private": true,
+  "scripts": {
+    "test": "echo 'gate ok' && exit 0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.14.2"
+}
